@@ -1,8 +1,16 @@
 # Welcome to our Wiki!
 
-## Planed Features
-* New loadout script | [infos: Post at Armaworld](http://armaworld.de/index.php?thread/2496-scriptfrage-ausr%C3%BCstungssystem-schleife-f%C3%BCr-addaction/)
-* find a new way to add our own category to Zeus - like the Ares resupply scripts
+#### For all information's about features and other stuff go to our page
+[Projectpage](https://nonsindeads.github.io/CobraTactics_Files_and_Missions/)
+
+#### Issues on GitHub not used fore feature requests
+
+***
+
+## Planed features:
 
 
-## More informations soon
+## Known issues:
+
+
+## Changelog:
